@@ -1,53 +1,37 @@
-# 🚀 Space Mechanic — RV e RA
+# 🚀 Space Mechanic — Realidade Virtual
 
 ## 📖 Sobre o projeto
 
-Space Mechanic é um projeto de jogo desenvolvido em Unity,
-com foco nas tecnologias de Realidade Virtual (RV) e
-Realidade Aumentada (RA), ambientado em um universo 3D
-com temática Sci-Fi.
+Space Mechanic é um jogo de Realidade Virtual (RV)
+desenvolvido em Unity, ambientado em um universo
+espacial tridimensional com temática Sci-Fi.
 
-O jogador assume o papel de um robô mecânico responsável
-pela manutenção de naves espaciais. Durante sua jornada
-pela nave-mãe, contará com o auxílio de uma inteligência
-artificial conselheira para identificar falhas, reparar
-equipamentos e realizar missões.
+O jogador assume o papel de um robô mecânico que
+transita pela sua nave-mãe, contando com o auxílio
+de uma inteligência artificial conselheira para
+identificar falhas e reparar naves espaciais.
 
 ## 🎯 Objetivo
 
-Desenvolver uma experiência imersiva e interativa,
-integrando tecnologias de realidade virtual e aumentada
-com exploração espacial, manutenção mecânica e resolução
-de problemas.
-
-## 🥽 Realidade Virtual (RV)
-
-A proposta da versão em RV é permitir que o jogador
-explore um ambiente virtual tridimensional, interagindo
-com equipamentos e realizando reparos em naves espaciais.
-
-## 📱 Realidade Aumentada (RA)
-
-A proposta da versão em RA é integrar elementos virtuais
-ao ambiente real, permitindo visualizar e interagir com
-modelos 3D de robôs, naves e componentes mecânicos.
+Proporcionar uma experiência imersiva em realidade
+virtual, combinando exploração espacial, manutenção
+mecânica e resolução de problemas.
 
 ## 🎮 Funcionalidades previstas
 
-- Cenário 3D com temática Sci-Fi;
-- Robô mecânico;
+- Ambiente virtual tridimensional;
 - Exploração da nave-mãe;
-- Missões de manutenção e reparação;
+- Robô mecânico controlável;
+- Interação com equipamentos e ferramentas;
+- Missões de reparação de naves;
 - IA conselheira;
-- Interação com objetos tridimensionais;
-- Experiências em realidade virtual e aumentada.
+- Cenário futurista com temática Sci-Fi.
 
 ## 🛠️ Tecnologias previstas
 
 - Unity
 - C#
-- AR Foundation
-- ARCore
+- OpenXR
 - XR Interaction Toolkit
 - Modelagem 3D
 - Git e GitHub
@@ -59,14 +43,6 @@ após a conclusão do desenvolvimento e dos testes.
 
 ## 🎓 Projeto acadêmico
 
-Curso: Análise e Desenvolvimento de Sistemas
-
-Instituição: Faculdade SENAI
-
-Disciplina: Realidade Virtual e Realidade Aumentada
-
-Ano: 2026
-
-## 🚧 Status do projeto
-
-🟡 Em desenvolvimento.
+- Instituição: Faculdade SENAI
+- Curso: Análise e Desenvolvimento de Sistemas
+- Ano: 2026
